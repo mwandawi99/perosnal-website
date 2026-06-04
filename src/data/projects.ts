@@ -9,7 +9,7 @@ export const projects: Project[] = [
     featured: true,
     detailSummary:
       'A fully automated pipeline that fetches article content from our website, sends it to Claude Sonnet via AWS Bedrock, and stores semantic tags in our database. The tags enable granular visitor segmentation, powering personalized email campaigns.',
-    diagramUrl: 'public/Bedrock_ai_tag_pipeline.png',
+    diagramUrl: 'Bedrock_ai_tag_pipeline.png',
   },
   {
     title: 'Containerized App Deployment on ECS',
