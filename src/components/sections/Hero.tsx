@@ -1,5 +1,5 @@
 import { motion, type Transition } from 'framer-motion';
-import { ArrowDown, Code2, Mail } from 'lucide-react';
+import { ArrowDown, Code2, Mail, FileText } from 'lucide-react';
 import { Button } from '../ui/Button';
 import { about } from '../../data/about';
 import { socialLinks } from '../../data/social';
@@ -79,6 +79,10 @@ export function Hero() {
           <Button href="#contact" variant="secondary">
             Contact Me
             <Mail size={16} />
+          </Button>
+          <Button href="/resume.pdf" variant="secondary" target="_blank" rel="noopener noreferrer">
+            <FileText size={16} />
+            View Resume
           </Button>
           {githubLink && (
             <Button href={githubLink.url} variant="secondary" target="_blank" rel="noopener noreferrer">

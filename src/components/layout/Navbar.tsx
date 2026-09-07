@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, FileText } from 'lucide-react';
 import { useScrollSpy } from '../../hooks/useScrollSpy';
 import { cn } from '../../lib/cn';
 
@@ -40,6 +40,17 @@ export function Navbar() {
               </a>
             </li>
           ))}
+          <li>
+            <a
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-400 hover:text-slate-200 transition-colors duration-200"
+            >
+              <FileText size={14} />
+              Resume
+            </a>
+          </li>
         </ul>
 
         {/* Mobile toggle */}
@@ -70,6 +81,18 @@ export function Navbar() {
                 </a>
               </li>
             ))}
+            <li>
+              <a
+                href="/resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 py-2 text-sm font-medium text-slate-400"
+                onClick={() => setMobileOpen(false)}
+              >
+                <FileText size={14} />
+                Resume
+              </a>
+            </li>
           </ul>
         </div>
       )}

@@ -18,7 +18,7 @@ export const socialLinks: SocialLink[] = [
   },
   {
     label: 'Email',
-    url: 'mailto:mwandawi@gmu.edu',
+    url: 'mailto:bahjat1.mohammad1@gmail.com',
     icon: 'mail',
   },
 ];
